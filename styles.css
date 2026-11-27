@@ -1,0 +1,17 @@
+body {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 15px;
+  background: white;
+  color: black;
+  font-family: "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+img { border: 1px solid #777; }
+.note { font-size: 14px; }
+
+@media (max-width: 850px) {
+  body { margin: 15px auto; }
+}
